@@ -1,6 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0a0a0f,30:0d1b2a,60:1b2838,100:0a0a0f&height=260&section=header&text=Malithi%20Weerasooriya&fontSize=52&fontColor=e8d5ff&fontAlignY=38&desc=✦%20Information%20Technology%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer%20✦&descAlignY=60&descSize=17&animation=blinking&stroke=c084fc&strokeWidth=1.5" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0a0a0f,30:0d1b2a,60:1b2838,100:0a0a0f&height=260&section=header&text=Malithi%20Weerasooriya&fontSize=52&fontColor=e8d5ff&fontAlignY=38&desc=✦%20Information%20Technology%20Undergraduate%20%7C%20Aspiring%20Software%20Engineer%20✦&descAlignY=60&descSize=17&animation=fadeIn&stroke=c084fc&strokeWidth=1.5" width="100%"/>
+<br/>
 
 <br/>
 
